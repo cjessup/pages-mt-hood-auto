@@ -4,7 +4,7 @@
 - **Repo:** https://github.com/cjessup/pages-mt-hood-auto
 - **Folder:** D:\GrokBot-SiteBuilder\pages-mt-hood-auto
 - **Grok CLI (exact):** `C:\Users\curti\.grok\bin\grok.exe --cwd "D:\GrokBot-SiteBuilder\pages-mt-hood-auto" -m grok-4.6 --reasoning-effort high --always-approve --output-format plain --no-alt-screen --no-plan --max-turns 80 --prompt-file "D:\GrokBot-SiteBuilder\_wsr-47-prompt.md"`
-- **Pages check:** pending at write time; confirmed after enable
+- **Pages check:** HTTP 200 at 12:23 PM PT on 2026-08-24 (`status: built`, source `main` `/`)
 - **Grok run:** exit 0, 744675 ms (~12.4 min), 12:08-12:20 PM PT on 2026-08-24
 
 Static HTML/CSS/JS rebuild. Squarespace was not migrated.
