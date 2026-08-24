@@ -1,0 +1,5 @@
+_shots/
+__pycache__/
+*.pyc
+_extract.py
+_extract2.py
